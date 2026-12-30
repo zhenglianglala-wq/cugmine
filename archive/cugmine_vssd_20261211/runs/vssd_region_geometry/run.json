@@ -1,0 +1,18 @@
+{
+  "variant": "vssd_region_geometry",
+  "params": 28229818,
+  "trainable_params": 28229818,
+  "initial_weights": "workspace/cug_new5/cug_3090_5models/weights/backbones/vssd.pth",
+  "parent_epoch": null,
+  "pretrained_parameter_coverage": 0.9998949873984878,
+  "patience": 10,
+  "max_epochs": 64,
+  "accumulate": 4,
+  "seed": 42,
+  "size": 512,
+  "eval_size": 512,
+  "per_domain_per_epoch": 1289,
+  "source_notes": {
+    "source": "Same geographic split as the parent boundary-bands run."
+  }
+}

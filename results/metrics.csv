@@ -1,0 +1,15 @@
+model,params,best_epoch,last_epoch,val_mIoU,test_mIoU,OA,grass,forest,building,road,bare,water,grass_to_bare,bare_to_grass,water_precision,water_recall,source
+boundary_followup,87318402,14,16,75.66,67.35,86.07,65.49,89.52,74.14,60.49,58.33,56.14,6.59,26.45,89.70,60.01,archive/cugmine_boundary_followup_20261210/runs/boundary_followup/final.json
+boundary_bands,87287679,30,40,75.24,67.06,85.93,65.35,89.51,73.91,57.93,58.03,57.64,6.51,26.23,86.88,63.13,archive/cugmine_two_ideas_20261207/runs/boundary_bands/final.json
+baseline,86907782,29,39,73.80,65.98,86.09,65.65,88.86,71.93,58.30,62.34,48.84,9.04,17.82,82.74,54.38,archive/cugmine_suite_20261210/runs/baseline/final.json
+geo_region_contour_seed42,87265565,12,22,70.67,63.58,84.85,64.13,88.18,70.20,55.35,56.69,46.97,5.90,26.99,87.78,50.25,archive/cugmine_region_contour_20261207/runs/geo_region_contour_seed42/final.json
+color_consensus,86960314,14,24,72.14,63.19,84.99,64.28,89.19,69.80,51.32,54.15,50.40,6.26,29.35,80.97,57.18,archive/cugmine_suite_20261210/runs/color_consensus/final.json
+topology_dino,86935757,12,22,70.60,62.62,85.39,65.86,88.63,71.36,51.74,59.86,38.28,9.21,18.63,81.13,42.03,archive/cugmine_suite_20261210/runs/topology_dino/final.json
+class_queries,49792966,9,19,66.87,62.59,83.78,62.39,86.83,71.94,52.22,55.78,46.37,7.03,27.36,83.92,50.90,archive/cugmine_suite_20261210/runs/class_queries/final.json
+vssd_base,28140294,23,33,65.12,62.34,84.62,61.09,87.96,67.81,52.19,60.04,44.94,9.30,18.52,68.76,56.48,archive/cugmine_vssd_20261211/runs/vssd_base/final.json
+vssd_region,28156528,15,25,65.97,61.78,84.34,62.02,87.40,67.20,51.00,60.56,42.50,10.44,16.55,79.07,47.89,archive/cugmine_vssd_20261211/runs/vssd_region/final.json
+color_isolation,87276585,11,21,67.40,61.68,84.86,63.02,87.89,66.14,50.43,60.49,42.10,7.39,17.94,91.50,43.82,archive/cugmine_two_ideas_20261207/runs/color_isolation/final.json
+vssd_region_color,28176285,15,25,64.30,61.52,84.12,62.46,87.51,68.87,52.16,57.86,40.28,9.57,21.17,72.56,47.51,archive/cugmine_vssd_region_color_20261211/runs/vssd_region_color/final.json
+topology_convnext,49771565,3,13,66.08,60.13,83.48,60.49,86.53,67.47,47.09,57.71,41.48,8.81,21.07,74.80,48.21,archive/cugmine_suite_20261210/runs/topology_convnext/final.json
+vssd_region_geometry,28229818,3,13,64.79,58.14,81.78,56.56,84.49,65.06,44.07,58.48,40.16,12.04,17.58,75.37,46.23,archive/cugmine_vssd_20261211/runs/vssd_region_geometry/final.json
+vssd_region_geometry_color,28249575,3,13,64.46,57.99,81.74,54.42,85.11,65.10,45.21,58.40,39.69,17.30,11.23,74.27,46.01,archive/cugmine_vssd_color_20261211/runs/vssd_region_geometry_color/final.json

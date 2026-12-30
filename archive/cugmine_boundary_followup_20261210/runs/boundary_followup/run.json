@@ -1,0 +1,17 @@
+{
+  "variant": "boundary_followup",
+  "params": 87318402,
+  "trainable_params": 30723,
+  "initial_weights": "cugmine_two_ideas_20261207/runs/boundary_bands/best.pt",
+  "parent_epoch": 30,
+  "patience": 10,
+  "max_epochs": 16,
+  "accumulate": 1,
+  "seed": 42,
+  "size": 512,
+  "eval_size": 512,
+  "per_domain_per_epoch": 1289,
+  "source_notes": {
+    "source": "Same geographic split as the parent boundary-bands run."
+  }
+}

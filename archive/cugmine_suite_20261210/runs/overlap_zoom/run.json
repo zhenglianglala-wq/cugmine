@@ -1,0 +1,17 @@
+{
+  "variant": "overlap_zoom",
+  "params": 87025533,
+  "trainable_params": 87025533,
+  "initial_weights": "cugmine_region_contour_20261207/weights/dinov2_vitb14_pretrain.pth",
+  "parent_epoch": null,
+  "patience": 10,
+  "max_epochs": 64,
+  "accumulate": 4,
+  "seed": 42,
+  "size": 512,
+  "eval_size": 512,
+  "per_domain_per_epoch": 1289,
+  "source_notes": {
+    "source": "Same geographic split as the parent boundary-bands run."
+  }
+}

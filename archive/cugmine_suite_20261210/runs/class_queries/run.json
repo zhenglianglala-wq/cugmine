@@ -1,0 +1,17 @@
+{
+  "variant": "class_queries",
+  "params": 49792966,
+  "trainable_params": 49792966,
+  "initial_weights": "cugmine_multi_domains_20261210/weights/convnext_small-0c510722.pth",
+  "parent_epoch": null,
+  "patience": 10,
+  "max_epochs": 64,
+  "accumulate": 4,
+  "seed": 42,
+  "size": 512,
+  "eval_size": 512,
+  "per_domain_per_epoch": 1289,
+  "source_notes": {
+    "source": "Same geographic split as the parent boundary-bands run."
+  }
+}

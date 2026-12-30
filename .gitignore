@@ -1,0 +1,13 @@
+._*
+.DS_Store
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.tif
+*.tiff
+*.png
+*.log
+.env*
+archive/workspace/
+*.bak

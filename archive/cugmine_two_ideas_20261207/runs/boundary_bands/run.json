@@ -1,0 +1,30 @@
+{
+  "arguments": {
+    "data": "data/cugmine_original",
+    "manifest": "cugmine_two_ideas_20261207/src/\u8bba\u6587\u8fd4\u4fee/CUGmine_\u51b295\u8ba1\u5212_20261207/\u5730\u7406\u7559\u51fa\u5019\u9009\u6e05\u5355.json",
+    "jiangxi": "workspace/data/fsft/jiangxi_test34",
+    "out": "cugmine_two_ideas_20261207/runs/boundary_bands",
+    "weights": "cugmine_region_contour_20261207/weights/dinov2_vitb14_pretrain.pth",
+    "backbone": "dinov2",
+    "experiment": "boundary_bands",
+    "device": "cuda",
+    "patience": 10,
+    "max_epochs": null,
+    "batch_size": 2,
+    "accumulate": 4,
+    "workers": 4,
+    "seed": 42,
+    "size": 512,
+    "backbone_lr": 2e-05,
+    "head_lr": 0.0003
+  },
+  "parameters": 87287679,
+  "split_sizes": {
+    "train": 1289,
+    "val": 142,
+    "test": 175,
+    "jiangxi": 101
+  },
+  "metric": "six-class global macro IoU",
+  "patience": 10
+}
